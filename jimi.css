@@ -1,0 +1,458 @@
+body {
+    background: url("./img/diwen.png") no-repeat center center;
+    /*加载背景图*/
+    /* 背景图不平铺 */
+    background-size: cover;
+    /* 让背景图基于容器大小伸缩 */
+    background-attachment: fixed;
+    /* 当内容高度大于图片高度时，背景图像的位置相对于viewport固定 */
+    /*此条属性必须设置否则可能无效*/
+    background-color: #151313;
+    /* 设置背景颜色，背景图加载过程中会显示背景色 */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    min-width: 1040;
+    position: relative;
+}
+
+.container::before,
+.container::after {
+    position: absolute;
+    /* background-size: cover; */
+    content: "";
+    bottom: 0;
+    z-index: -2;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.container::before {
+    width: 394px;
+    height: 468px;
+    left: 0;
+    background-image: url(./left-bottom.png);
+}
+
+.container::after {
+    width: 487px;
+    height: 412px;
+    right: 0;
+    background-image: url(./right_bottom.png);
+}
+
+.main {
+    min-width: 1000px;
+    min-height: 564px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    z-index: 1;
+    display: flex;
+}
+
+.main .main_left {
+    flex: 50%;
+    min-width: 500px;
+    min-height: 564px;
+    display: flex;
+    position: relative;
+    justify-content: space-around;
+    flex-direction: column;
+    background: linear-gradient(0deg, #3a485a 0%, #607089 100%);
+    z-index: 2;
+    padding: 80px 80px 48px;
+}
+
+.main_left::before,
+.main_left::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 3;
+}
+
+.main_left::before {
+    background-image: url(./left-top.png);
+    background-repeat: no-repeat;
+    background-position: 0 0;
+}
+
+.main_left::after {
+    background-image: url(./right-top.png);
+    background-repeat: no-repeat;
+    background-position: right bottom;
+}
+
+.top_img img {
+    width: 144px;
+}
+
+.top h2 {
+    color: #FFFFFF;
+    margin-top: 20px;
+}
+
+.middle {
+    padding-top: 20px;
+    padding-bottom: 100px;
+}
+
+.middle p {
+    font-size: 14px;
+}
+
+.middle .mid_title {
+    color: #677588;
+}
+
+.middle .mid_content {
+    color: #fff;
+    width: 340px;
+    margin-top: 18px;
+}
+
+.bottom {
+    width: 340px;
+    border-top: 1px solid #687382;
+    z-index: 5;
+    padding-top: 50px;
+}
+
+.bottom a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+    text-align: center;
+    position: relative;
+}
+
+.bottom .bgimg {
+    position: absolute;
+    top: -12px;
+    left: 100px;
+}
+
+.bottom_content {
+    cursor: pointer;
+}
+
+.bottom_content:hover {
+    color: #abaeb3;
+}
+
+.main .main_right {
+    flex: 50%;
+    min-width: 500px;
+    min-height: 564px;
+    background: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    padding: 64px 70px 48px;
+    color: #4048A0;
+}
+
+.title_reg {
+    position: relative;
+    padding-bottom: 40px;
+}
+
+.title_reg>p {
+    position: absolute;
+    right: 0;
+    font-size: 14px;
+}
+
+.title_reg>p a {
+    text-decoration: none;
+    color: #4048A0;
+}
+
+.title_reg>p a:hover {
+    color: #84D2FF;
+}
+
+.inp_user input {
+    display: block;
+    width: 100%;
+    height: 40px;
+    margin-bottom: 20px;
+    padding: 9px 14px;
+    opacity: 0.5;
+    outline: 0;
+    font-size: 1rem;
+}
+
+.ckx_user {
+    position: relative;
+    font-size: 14px;
+}
+
+.ckx_user input {
+    cursor: pointer;
+    zoom: 1.3;
+    vertical-align: -1px;
+}
+
+.ckx_user span,
+.ckx_user label {
+    display: inline-block;
+    margin-left: 5px;
+    color: inherit;
+    font-size: inherit;
+    cursor: pointer;
+}
+
+.ckx_user label input {
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+.ckx_user a {
+    position: absolute;
+    right: 0;
+    text-decoration: none;
+    color: #4048A0;
+}
+
+.confirm_user {
+    margin-top: 20px;
+}
+
+.confirm_user button {
+    width: 100%;
+    height: 38px;
+    letter-spacing: 15px;
+    text-indent: 15px;
+    font-size: 18px;
+    color: #131010;
+    background: #FE7300;
+    border: 0;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.confirm_user span {
+    display: block;
+    text-align: center;
+}
+
+.confirm_user span>a {
+    text-decoration: none;
+    color: #4048A0;
+    font-size: 14px;
+}
+
+.login_way {
+    margin-top: 45px;
+}
+
+.osc {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.osc a {
+    text-decoration: none;
+}
+
+.osc a>span {
+    display: inline-block;
+    vertical-align: top;
+    line-height: 32px;
+    margin-left: 10px;
+    color: #4048A0;
+}
+
+.others {
+    position: relative;
+}
+
+.others hr {
+    opacity: 0.5;
+    line-height: 0;
+    text-align: center;
+    z-index: -1;
+}
+
+.others hr::after {
+    position: absolute;
+    left: 130px;
+    top: -5px;
+    bottom: 0;
+    padding: 0 15px;
+    background: #FFFFFF;
+    content: "其他方式登录 ";
+    z-index: 9999;
+    font-size: 14px;
+}
+
+.target {
+    margin-top: 18px;
+    margin-left: 20px;
+    position: relative;
+    white-space: nowrap;
+}
+
+.target a {
+    padding-right: 40px;
+}
+
+.target .more:hover span {
+    display: inline;
+}
+
+.more>a {
+    display: inline-block;
+}
+
+.more span {
+    display: none;
+    position: absolute;
+    inset: -40px 95px;
+    z-index: 999;
+    width: 200px;
+    height: 100px;
+    background: #FFFFFF;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.more span::before,
+.more span::after {
+    width: 0px;
+    height: 0px;
+    border: transparent solid;
+    position: absolute;
+    left: 100%;
+    content: ""
+}
+
+.more span::before {
+    border-width: 10px;
+    border-left-color: #fff;
+    top: 44px;
+}
+
+.more span::after {
+    border-width: 8px;
+    border-left-color: #fff;
+    top: 46px;
+}
+
+.more span a {
+    display: inline-block;
+    margin: 10px 10px;
+    padding: 0;
+}
+
+.more:hover span {
+    display: block;
+}
+
+.box1 ul li {
+    /* 导航栏的 */
+    list-style: none;
+    /* 列表样式:无 */
+}
+
+.box1 ul li a {
+    /* 导航栏的 */
+    position: relative;
+    /* 位置父子级 */
+    display: block;
+    padding: 10px 50px;
+    margin: 20px 0px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+.box1 ul li a:after {
+    /* 导航栏的 */
+    content: '';
+    position: absolute;
+    top: 1px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgb(206, 205, 205);
+    transform: scale(0);
+    transition: .3s;
+    z-index: -1;
+}
+
+.box1 ul li a:hover:after {
+    /* 导航栏的 导航栏停留的黑块 */
+    transform: scale(1);
+}
+
+.box1 .t,
+.p {
+    /* 导航栏的 */
+    display: flex;
+    overflow: hidden;
+}
+
+
+
+.tupiana {
+    /* 首页底纹 */
+    background: url("./img/diwen2.png") no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+}
+
+.tupianb {
+    /* 三条杠的图片 */
+    position: absolute;
+    left: 92%;
+    top: 3%;
+    height: 25px;
+    width: 30px;
+}
+
+.tupianc {
+    /* 罗德岛logo图片 */
+    position: absolute;
+    left: 4%;
+    top: 3%;
+    height: 70px;
+    width: 151px;
+}
+
+/* 登录/注册页底部提示气泡样式（原内联样式迁入） */
+.gg {
+    width: 200px;
+    height: 100px;
+    position: relative;
+    background: #fff;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.gg::after {
+    position: absolute;
+    width: 0;
+    height: 0;
+    content: "";
+    left: 100%;
+    border: transparent solid;
+    border-left-color: #fff;
+    border-width: 9px;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+}

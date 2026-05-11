@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="明日方舟主题站点 — 干员阵营">
+	<title>明日方舟 — 干员</title>
+	<link rel="icon" href="img/yj.ico" type="image/x-icon">
+	<link rel="stylesheet" href="css/theme.css">
+	<link rel="stylesheet" href="css/layout.css">
+	<link rel="stylesheet" href="css/pages/operators.css">
+</head>
+
+<body class="page page--operators">
+	<header class="site-header" role="banner">
+		<a class="site-logo" href="index.html">
+			<img src="img/logo.png" width="151" height="70" alt="明日方舟">
+			<span class="site-logo__text">Rhodes Island</span>
+		</a>
+		<nav class="site-nav" aria-label="主导航">
+			<ul>
+				<li><a href="index.html" data-nav="home">首页</a></li>
+				<li><a href="情报.html" data-nav="intel">情报</a></li>
+				<li><a href="干员.html" data-nav="operators">干员</a></li>
+				<li><a href="登录.html" data-nav="login">登录</a></li>
+				<li><a href="注册.html" data-nav="register">注册</a></li>
+			</ul>
+		</nav>
+		<button type="button" class="site-help" data-help="干员页：展示各阵营背景与代表角色（课程素材）。" title="帮助"
+			aria-label="帮助">
+			<img src="img/ganggnag-1.png" alt="" width="22" height="18">
+		</button>
+	</header>
+
+	<main class="site-main site-main--operators" id="main">
+		<div class="operators-stage" aria-live="polite">
+			<button type="button" class="operators-arrow operators-arrow--prev" id="opPrev" aria-label="上一地区">
+				<img src="img/l.png" alt="">
+			</button>
+			<button type="button" class="operators-arrow operators-arrow--next" id="opNext" aria-label="下一地区">
+				<img src="img/l.png" alt="" class="operators-arrow__flip">
+			</button>
+
+			<section class="operators-slide operators-slide--1 is-active" data-index="0">
+				<div class="operators-caption">
+					<h2>罗 德 岛</h2>
+					<p>阿米娅 · 凯尔希</p>
+				</div>
+			</section>
+			<section class="operators-slide operators-slide--2" data-index="1">
+				<div class="operators-caption">
+					<h2>炎 国 龙 门</h2>
+					<p>星熊 · 陈</p>
+				</div>
+			</section>
+			<section class="operators-slide operators-slide--3" data-index="2">
+				<div class="operators-caption">
+					<h2>企 鹅 物 流</h2>
+					<p>德克萨斯 · 能天使</p>
+				</div>
+			</section>
+			<section class="operators-slide operators-slide--4" data-index="3">
+				<div class="operators-caption">
+					<h2>莱 茵 生 命</h2>
+					<p>白面鸮 · 麦哲伦</p>
+				</div>
+			</section>
+			<section class="operators-slide operators-slide--5" data-index="4">
+				<div class="operators-caption">
+					<h2>格 拉 斯 哥 帮</h2>
+					<p>因陀罗 · 推进之王</p>
+				</div>
+			</section>
+		</div>
+	</main>
+
+	<script src="js/site.js"></script>
+	<script src="js/operators.js"></script>
+</body>
+
+</html>

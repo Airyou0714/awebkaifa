@@ -1,0 +1,41 @@
+/* 登录/注册：顶栏 + 居中卡片，移动端堆叠 */
+.page--auth .site-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--header-h) + 1.5rem) 1rem 2rem;
+  min-height: 100vh;
+}
+
+.page--auth .container {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1040px) {
+  .page--auth .container {
+    min-width: 0 !important;
+  }
+
+  .page--auth .main {
+    min-width: 0 !important;
+    flex-direction: column !important;
+    min-height: auto !important;
+  }
+
+  .page--auth .main .main_left,
+  .page--auth .main .main_right {
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+
+  .page--auth .main .main_left {
+    min-height: 280px !important;
+    padding: 48px 32px 32px !important;
+  }
+
+  .page--auth .main .main_right {
+    padding: 40px 28px 32px !important;
+  }
+}

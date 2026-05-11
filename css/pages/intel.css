@@ -1,0 +1,148 @@
+/* 情报页 */
+.page--intel {
+  background: #0b0e12 url("../../img/diwen1.png") no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.intel-main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 3rem;
+}
+
+.intel-head {
+  margin: 1.5rem 0 1.25rem;
+  padding-left: 0.25rem;
+  border-left: 3px solid var(--color-accent);
+}
+
+.intel-head__en {
+  margin: 0;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--color-text);
+}
+
+.intel-head__zh {
+  margin: 0.35rem 0 0;
+  font-size: 1rem;
+  color: var(--color-text-muted);
+}
+
+.intel-head__tag {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.intel-carousel-wrap {
+  margin-bottom: 2rem;
+}
+
+.intel-carousel-wrap .site-carousel__viewport {
+  height: min(42vh, 400px);
+  min-height: 220px;
+}
+
+.intel-feed {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.intel-feed ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.intel-feed__item {
+  position: relative;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.intel-feed__item:last-child {
+  border-bottom: 0;
+}
+
+.intel-feed__accent {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  background: linear-gradient(90deg, rgba(61, 159, 255, 0.45), rgba(61, 159, 255, 0.08));
+  transition: width 0.35s var(--ease-out, ease);
+  pointer-events: none;
+}
+
+.intel-feed__item:hover .intel-feed__accent {
+  width: 108px;
+}
+
+.intel-feed__link {
+  display: block;
+  padding: 1rem 1.25rem 1rem 1.5rem;
+  text-decoration: none;
+  color: inherit;
+  position: relative;
+  z-index: 1;
+}
+
+.intel-feed__meta {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.intel-feed__type {
+  margin-left: 0.75rem;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.intel-feed__title {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+  color: var(--color-text);
+}
+
+.intel-feed__link:hover .intel-feed__title {
+  color: #fff;
+}
+
+.intel-deco {
+  display: none;
+}
+
+@media (min-width: 1100px) {
+  .intel-layout-wide {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  .intel-deco {
+    display: block;
+    border-radius: var(--radius);
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .intel-deco img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+}

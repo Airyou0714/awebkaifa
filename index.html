@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="明日方舟主题静态站点 — 首页">
+	<title>明日方舟 — 首页</title>
+	<link rel="icon" href="img/yj.ico" type="image/x-icon">
+	<link rel="stylesheet" href="css/theme.css">
+	<link rel="stylesheet" href="css/layout.css">
+	<link rel="stylesheet" href="css/carousel.css">
+	<link rel="stylesheet" href="css/pages/home.css">
+</head>
+
+<body class="page page--home">
+	<header class="site-header" role="banner">
+		<a class="site-logo" href="index.html">
+			<img src="img/logo.png" width="151" height="70" alt="明日方舟">
+			<span class="site-logo__text">Rhodes Island</span>
+		</a>
+		<nav class="site-nav" aria-label="主导航">
+			<ul>
+				<li><a href="index.html" data-nav="home">首页</a></li>
+				<li><a href="情报.html" data-nav="intel">情报</a></li>
+				<li><a href="干员.html" data-nav="operators">干员</a></li>
+				<li><a href="登录.html" data-nav="login">登录</a></li>
+				<li><a href="注册.html" data-nav="register">注册</a></li>
+			</ul>
+		</nav>
+		<button type="button" class="site-help" data-help="罗德岛终端：课程展示占位，无真实业务逻辑。" title="帮助"
+			aria-label="帮助">
+			<img src="img/ganggnag-1.png" alt="" width="22" height="18">
+		</button>
+	</header>
+
+	<main class="site-main" id="main">
+		<section class="home-hero" aria-labelledby="home-title">
+			<div class="home-hero__carousel-wrap">
+				<div class="site-carousel home-hero__carousel" id="homeCarousel" data-autoplay="5500">
+					<div class="site-carousel__viewport">
+						<div class="site-carousel__track">
+							<div class="site-carousel__slide" aria-hidden="false">
+								<img src="img/Hua/7.png" alt="宣传图 1" width="1200" height="675" loading="eager">
+							</div>
+							<div class="site-carousel__slide" aria-hidden="true">
+								<img src="img/Hua/1.png" alt="宣传图 2" width="1200" height="675" loading="lazy">
+							</div>
+							<div class="site-carousel__slide" aria-hidden="true">
+								<img src="img/Hua/5.png" alt="宣传图 3" width="1200" height="675" loading="lazy">
+							</div>
+							<div class="site-carousel__slide" aria-hidden="true">
+								<img src="img/Hua/6.jpg" alt="宣传图 4" width="1200" height="675" loading="lazy">
+							</div>
+						</div>
+					</div>
+					<button type="button" class="site-carousel__btn site-carousel__btn--prev" aria-label="上一张">‹</button>
+					<button type="button" class="site-carousel__btn site-carousel__btn--next" aria-label="下一张">›</button>
+					<div class="site-carousel__dots" aria-hidden="true"></div>
+				</div>
+			</div>
+			<div class="home-hero__copy">
+				<p class="home-hero__kicker">Arknights</p>
+				<h1 class="home-hero__title" id="home-title">RHODES ISLAND</h1>
+				<p class="home-hero__sub">罗德岛制药公司 — 为感染者的未来而战</p>
+				<div class="home-hero__tags" aria-hidden="true">
+					<span>ARK</span>
+					<span>NIG</span>
+					<span>GRS</span>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<script src="js/site.js"></script>
+	<script src="js/carousel.js"></script>
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+			var el = document.getElementById("homeCarousel");
+			if (el && window.SiteCarousel) new SiteCarousel(el);
+		});
+	</script>
+</body>
+
+</html>

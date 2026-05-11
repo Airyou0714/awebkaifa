@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>明日方舟 — 注册</title>
+	<link rel="icon" href="img/yj.ico" type="image/x-icon">
+	<link rel="stylesheet" href="css/theme.css">
+	<link rel="stylesheet" href="css/layout.css">
+	<link rel="stylesheet" href="jimi.css">
+	<link rel="stylesheet" href="css/pages/auth-shell.css">
+</head>
+
+<body class="page page--auth">
+	<header class="site-header" role="banner">
+		<a class="site-logo" href="index.html">
+			<img src="img/logo.png" width="151" height="70" alt="明日方舟">
+			<span class="site-logo__text">Rhodes Island</span>
+		</a>
+		<nav class="site-nav" aria-label="主导航">
+			<ul>
+				<li><a href="index.html" data-nav="home">首页</a></li>
+				<li><a href="情报.html" data-nav="intel">情报</a></li>
+				<li><a href="干员.html" data-nav="operators">干员</a></li>
+				<li><a href="登录.html" data-nav="login">登录</a></li>
+				<li><a href="注册.html" data-nav="register">注册</a></li>
+			</ul>
+		</nav>
+		<button type="button" class="site-help" data-help="注册页为前端展示，未连接真实注册接口。" title="帮助"
+			aria-label="帮助">
+			<img src="img/ganggnag-1.png" alt="" width="22" height="18">
+		</button>
+	</header>
+
+	<main class="site-main" id="main">
+		<div class="container">
+			<div class="main">
+				<div class="main_left">
+					<div class="top">
+						<div class="top_img">
+							<img src="logo.svg" alt="明日方舟">
+						</div>
+						<h2>明日方舟</h2>
+					</div>
+					<div class="middle">
+						<p class="mid_title">——————</p>
+						<p class="mid_content">《明日方舟》是由鹰角网络自主开发运营的一款策略塔防类手游。游戏题材新颖，结合了科幻、末世废土等元素，人物设计风格突出，玩法多样，配乐深受好评。</p>
+					</div>
+				</div>
+				<div class="main_right">
+					<div class="title_reg">
+						<h2>注册</h2>
+						<p>已有账号？<a href="登录.html">前往登录</a></p>
+					</div>
+					<form class="inp_user" action="#" method="post" onsubmit="return false;">
+						<label class="visually-hidden" for="reg-id">账号</label>
+						<input type="text" id="reg-id" name="login" autocomplete="username"
+							placeholder="手机 / 邮箱 / 个人空间地址">
+						<label class="visually-hidden" for="reg-pw">密码</label>
+						<input type="password" id="reg-pw" name="password" autocomplete="new-password"
+							placeholder="请输入密码">
+					</form>
+					<div class="ckx_user">
+						<a href="javascript:void(0)">短信验证注册</a>
+					</div>
+					<div class="confirm_user">
+						<button type="button">注册</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</main>
+
+	<script src="js/site.js"></script>
+</body>
+
+</html>
